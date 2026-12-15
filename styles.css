@@ -104,3 +104,10 @@ li {
 .contact-row a:has(> .linkedin-icon) {
   text-decoration: none;
 }
+
+/* On wide pages (more than about half of a typical 1920px screen), center the text. */
+@media (min-width: 960px) {
+  body {
+    padding: 20px 200px 20px 200px;
+  }
+}
