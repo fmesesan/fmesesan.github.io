@@ -36,23 +36,25 @@ li {
 
 .contact-row {
   display: flex;
-  flex-direction: row;
   flex-wrap: wrap;
-  justify-content: space-between;
   align-items: center;
-  gap: 20px;
-  padding: 0px 20px 0px 20px;
+  gap: 12px 16px;
+  /* 10% free on the left; 20%-50% free on the right, growing with page width */
+  padding: 20px clamp(20%, calc(100% - 800px), 50%) 20px 10%;
+    border: 1px solid red;
+
 }
 
-/* Contact items keep their natural width (never squeezed) and only
-   wrap to a second row when the line has no room left. */
 .contact-row div {
-  margin: 10px 10px;
+  flex: 1 1 170px;
+  border: 1px solid gray;
+  min-width: 100px;
   display: flex;
   align-items: center;
-  gap: 6px;
-
+  gap: 8px;
+  margin: 0;
 }
+
 
 /* Shared styles for the phone, email and LinkedIn icons. */
 .phone-icon,
